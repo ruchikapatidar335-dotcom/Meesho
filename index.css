@@ -1,0 +1,9 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.fixed{
+    width: 600px;
+    height: 45px;
+    padding: 11px;
+}
